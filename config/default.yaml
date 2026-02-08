@@ -1,0 +1,19 @@
+# Default inference configuration for SimPO models
+
+model:
+  # HuggingFace model ID or local path to a SimPO-trained model
+  model_id: "princeton-nlp/gemma-2-9b-it-SimPO"
+  # Model precision: bfloat16, float16, or float32
+  torch_dtype: "bfloat16"
+  # Device: cuda, cpu, or auto
+  device: "cuda"
+
+generation:
+  # Greedy decoding (deterministic output)
+  do_sample: false
+  # Maximum number of new tokens to generate
+  max_new_tokens: 200
+  # Sampling temperature (only used when do_sample is true)
+  temperature: 1.0
+  # Nucleus sampling threshold (only used when do_sample is true)
+  top_p: 1.0
